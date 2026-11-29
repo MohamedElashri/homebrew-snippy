@@ -1,28 +1,28 @@
 class Snippy < Formula
   desc "Terminal client for the Snipo snippet manager"
   homepage "https://github.com/MohamedElashri/snipo"
-  version "2.2.6"
+  version "2.2.7"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/MohamedElashri/snipo/releases/download/v2.2.6/snippy_2.2.6_darwin_arm64.tar.gz"
-      sha256 "c52abdd4c2a5de531d1a99118a62b37808a2b3fd6b6bd8f58a4f96b70b6512b5"
+      url "https://github.com/MohamedElashri/snipo/releases/download/v2.2.7/snippy_2.2.7_darwin_arm64.tar.gz"
+      sha256 "f93264e0205ff80d381a6edc176084fcec7d2359be493da966ae4203cb26f5b0"
     end
     on_intel do
-      url "https://github.com/MohamedElashri/snipo/releases/download/v2.2.6/snippy_2.2.6_darwin_amd64.tar.gz"
-      sha256 "5c18b58477652e4d7f2bad78e949d4b8ccb1115b96152a423d09f70561bb91e0"
+      url "https://github.com/MohamedElashri/snipo/releases/download/v2.2.7/snippy_2.2.7_darwin_amd64.tar.gz"
+      sha256 "5ed04f9181ce24b93e9d825834c5f8b2ff034fbb495a11eb3d206b2eaff31e82"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/MohamedElashri/snipo/releases/download/v2.2.6/snippy_2.2.6_linux_arm64.tar.gz"
-      sha256 "2ccedef4580503d56ea62bb1f9d5d5c06a77ac8fe35af666fa9d35e06f699833"
+      url "https://github.com/MohamedElashri/snipo/releases/download/v2.2.7/snippy_2.2.7_linux_arm64.tar.gz"
+      sha256 "fcafdf1837d636cc10362213366d258d0ce76d3b38b2bc6cfb3b01b5fc88f133"
     end
     on_intel do
-      url "https://github.com/MohamedElashri/snipo/releases/download/v2.2.6/snippy_2.2.6_linux_amd64.tar.gz"
-      sha256 "8595d44c14dc0c8c59b9ebfc1b56a7cbeede1adb9f930762b4bd0a48484eec3e"
+      url "https://github.com/MohamedElashri/snipo/releases/download/v2.2.7/snippy_2.2.7_linux_amd64.tar.gz"
+      sha256 "5432d7b0e7f01def02211b3c089250312e127a928d1ec670ca0114cdff644a79"
     end
   end
 
@@ -31,6 +31,6 @@ class Snippy < Formula
   end
 
   test do
-    assert_match "2.2.6", shell_output("#{bin}/snippy version")
+    assert_match "2.2.7", shell_output("#{bin}/snippy version")
   end
 end
